@@ -1,0 +1,997 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ashok Vennapusa — Full Stack Developer | MERN Stack</title>
+  <meta name="description"
+    content="Portfolio of Ashok Vennapusa, a Full Stack Developer specializing in React.js, Node.js, Express.js, and MongoDB." />
+  <meta property="og:title" content="Ashok Vennapusa — Full Stack Developer Portfolio" />
+  <meta property="og:description"
+    content="Full Stack Developer specializing in modern web applications and MERN stack development." />
+  <meta property="og:type" content="website" />
+  <!--link rel="icon" type="image/png" href="profile.png" />-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Global Floating Navigation Bar -->
+  <header class="hero-quick-nav">
+    <div class="nav-box">
+      <nav class="nav-links">
+        <a href="#hero" class="nav-item active" aria-label="Home"><i data-lucide="home"></i></a>
+        <a href="#about" class="nav-item"><i data-lucide="user"></i> <span>About</span></a>
+        <a href="#skills" class="nav-item"><i data-lucide="brain"></i> <span>Skills</span></a>
+        <a href="#experience" class="nav-item"><i data-lucide="briefcase"></i> <span
+            class="nav-label-long">Experience</span><span class="nav-label-short">Exp</span></a>
+        <a href="#projects" class="nav-item"><i data-lucide="folder-kanban"></i> <span>Projects</span></a>
+        <a href="#certifications" class="nav-item"><i data-lucide="award"></i> <span
+            class="nav-label-long">Certificates</span><span class="nav-label-short">Certs</span></a>
+        <a href="#contact" class="nav-item nav-cta-talk"><span class="talk-text">Let's Talk</span> <i
+            data-lucide="arrow-right" class="talk-arrow"></i></a>
+      </nav>
+      <button id="menu-toggle" class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+        <div class="burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </button>
+    </div>
+    <!-- Mobile Upward Expanding Nav Menu -->
+    <div id="mobile-nav" class="mobile-nav glass-strong" role="menu" aria-label="Mobile Navigation">
+      <a href="#hero" class="nav-item-mobile active" role="menuitem"><i data-lucide="home"></i> <span>Home</span></a>
+      <a href="#about" class="nav-item-mobile" role="menuitem"><i data-lucide="user"></i> <span>About</span></a>
+      <a href="#skills" class="nav-item-mobile" role="menuitem"><i data-lucide="brain"></i> <span>Skills</span></a>
+      <a href="#experience" class="nav-item-mobile" role="menuitem"><i data-lucide="briefcase"></i>
+        <span>Experience</span></a>
+      <a href="#projects" class="nav-item-mobile" role="menuitem"><i data-lucide="folder-kanban"></i>
+        <span>Projects</span></a>
+      <a href="#certifications" class="nav-item-mobile" role="menuitem"><i data-lucide="award"></i>
+        <span>Certifications</span></a>
+      <a href="#contact" class="nav-item-mobile nav-cta-talk-mobile" role="menuitem"><span class="talk-text">Let's
+          Talk</span> <i data-lucide="arrow-right" class="talk-arrow"></i></a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. Hero Section -->
+    <section id="hero">
+      <!-- Interactive Constellation Canvas Background -->
+      <canvas id="constellation-canvas" aria-hidden="true"></canvas>
+
+      <!-- Subtle Decorative Background Elements -->
+      <div class="hero-bg-overlay pointer-events-none"></div>
+      <div class="hero-dots-pattern pointer-events-none"></div>
+      <div class="hero-subtle-glow pointer-events-none"></div>
+      <div class="hero-abstract-line pointer-events-none"></div>
+
+      <!-- Top Utility Bar: Live Clock & Social Icons -->
+      <div class="hero-top-bar hero-anim-6">
+        <div class="hero-clock" id="hero-clock" aria-label="Live Clock">
+          <i data-lucide="clock" class="clock-icon"></i>
+          <span id="hero-clock-time">--:--:--</span>
+          <span class="clock-sep">•</span>
+          <span id="hero-clock-date">---, --- --</span>
+        </div>
+
+        <div class="hero-social-icons">
+          <a href="https://github.com/ashokreddy92" target="_blank" rel="noopener noreferrer"
+            class="social-icon-btn github" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+
+          <a href="https://www.linkedin.com/in/ashok-vennapusa-b15481357" target="_blank" rel="noopener noreferrer"
+            class="social-icon-btn linkedin" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+
+          <a href="mailto:vennapusaashok8@gmail.com" class="social-icon-btn email" aria-label="Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+
+          <a href="https://wa.me/919948287427" target="_blank" rel="noopener noreferrer"
+            class="social-icon-btn whatsapp" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Centered Hero Main Content -->
+      <div class="container hero-center-container">
+        <div class="hero-center-content">
+
+          <!-- Greeting -->
+          <div class="hero-greeting hero-anim-1" tabindex="0" aria-label="Greeting">
+            <span class="wave-hand">👋</span>
+            <span id="hero-greeting-text" class="greeting-text">
+              Hell<span class="main-o">o</span><span class="extra-o-wrapper"></span><span class="excl-mark">!</span>
+            </span>
+          </div>
+
+          <!-- Main Name -->
+          <h1 class="hero-name-title hero-anim-2" id="hero-name-title" aria-label="Ashok Vennapusa">
+            <span class="name-word name-Ashok" data-word="Ashok">ASHOK </span>
+            <!-- <span class="name-space"></span> -->
+            <span class="name-word name-Vennapusa" data-word="Vennapusa">VENNAPUSA</span>
+          </h1>
+
+          <!-- Professional Role -->
+          <div class="hero-role-box hero-anim-3">
+            <span id="typewriter" class="hero-typewriter-span"></span>
+            <span class="typing-cursor">|</span> 
+          </div>
+
+          <!-- Professional Tagline -->
+          <p class="hero-tagline hero-anim-4">
+            Building modern, scalable, and responsive web applications with
+            React.js, Node.js, Express.js, and MongoDB.
+          </p>
+
+          <!-- Call-To-Action Buttons -->
+
+          <div class="hero-cta-group hero-anim-5">
+
+            <a href="#projects" class="btn btn-hero-primary">
+              View Projects
+              <i data-lucide="arrow-right" style="width: 1rem; height: 1rem;"></i>
+            </a>
+
+            <a href="Ashok_Vennapusa_Resume.pdf" download="Ashok_Vennapusa_Resume.pdf" class="btn btn-hero-secondary"
+              aria-label="Download Ashok Vennapusa Resume PDF">
+              <i data-lucide="download" style="width: 1rem; height: 1rem;"></i>
+              Download Resume
+            </a>
+
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Subtle Floating Keywords -->
+      <div class="hero-keywords-wrapper pointer-events-none">
+        <span class="floating-keyword keyword-1">React.js</span>
+        <span class="floating-keyword keyword-2">Node.js</span>
+        <span class="floating-keyword keyword-3">JavaScript</span>
+        <span class="floating-keyword keyword-4">MongoDB</span>
+        <span class="floating-keyword keyword-5">Express.js</span>
+        <span class="floating-keyword keyword-6">Django</span>
+        <span class="floating-keyword keyword-7">REST APIs</span>
+        <span class="floating-keyword keyword-8">Python</span>
+        <span class="floating-keyword keyword-9">Java</span>
+      </div>
+    </section>
+
+    <!-- 3. About Me Section -->
+    <section id="about" class="section-padding about-section-redesign">
+      <!-- Dynamic Racing Through Square Boxes Background Canvas & Subtle Warm Glow -->
+      <div class="about-racing-bg-layer" aria-hidden="true">
+        <!-- Soft Warm Peach/Pink Center Glow (Behind Terminal & Content) -->
+        <div class="about-warm-glow-backdrop"></div>
+        <!-- Infinite 3D Racing Square-Box Canvas -->
+        <canvas id="about-racing-canvas" class="about-racing-canvas"></canvas>
+        <!-- Seamless Edge Fades (Home -> About -> Skills) -->
+        <div class="about-racing-edge-fade about-edge-fade-top" aria-hidden="true"></div>
+        <div class="about-racing-edge-fade about-edge-fade-bottom" aria-hidden="true"></div>
+      </div>
+
+      <div class="container">
+
+        <!-- Art-Directed Editorial Hero Intro (Reference Style) -->
+        <div class="about-hero-intro reveal" data-parallax-depth="2">
+          <p class="about-greeting-text">
+            <span class="wave-emoji" aria-hidden="true">👋</span> Hey, I'm <strong class="about-name-highlight">Ashok
+              Vennapusa</strong>, building scalable software solutions and I'm a...
+          </p>
+          <h2 class="about-hero-statement">
+            <span class="about-statement-lead">Full-Stack Developer &amp; Software Engineer,</span>
+            <span class="about-statement-body">specialized in building scalable, intelligent software solutions
+              that</span>
+            <span class="about-badges-cluster" aria-label="Core Capabilities">
+              <span class="about-sticker-badge badge-automation" data-parallax-depth="5"
+                title="Workflow & Business Automation">
+                <span class="badge-icon">💻</span>
+                <span class="badge-text">Full-Stack</span>
+              </span>
+              <span class="about-sticker-badge badge-powerbi" data-parallax-depth="4"
+                title="Interactive Dashboards & Business Intelligence">
+                <span class="badge-icon">⚛️</span>
+                <span class="badge-text">React &amp; Node.js</span>
+              </span>
+              <span class="about-sticker-badge badge-aiml" data-parallax-depth="6"
+                title="Machine Learning & AI Modeling">
+                <span class="badge-icon" aria-hidden="true">🗄️</span>
+                <span class="badge-text">MongoDB &amp;SQL</span>
+              </span>
+              <span class="about-sticker-badge badge-py-sql" data-parallax-depth="5"
+                title="Data Engineering with Python & SQL">
+                <span class="badge-icon" aria-hidden="true">⚡</span>
+                <span class="badge-text">Python &amp; Java</span>
+              </span>
+              <span class="about-sticker-badge badge-snowflake" data-parallax-depth="4"
+                title="Cloud Warehousing & Pipelines">
+                <span class="badge-icon">☁️</span>
+                <span class="badge-text">AWS &amp; Cloud</span>
+              </span>
+            </span>
+            <span class="about-statement-end">solutions.</span>
+          </h2>
+        </div>
+
+        <!-- Main About Grid: Profile + Summary + Highlights + Specializations -->
+        <div class="about-main-composition">
+          <!-- Left Column: Previous Profile Picture with floating badges & background shapes -->
+          <div class="about-visual reveal">
+            <div class="about-image-wrapper">
+              <div class="about-image-glow"></div>
+              <img src="assets/Profile.png" alt="Ashok Vennapusa" class="about-profile-img" width="384" height="384"
+                loading="lazy" />
+              <!-- Floating metrics on about section -->
+              <div class="about-floating-badge badge-projects animate-float" style="animation-duration: 6s;">
+                <i data-lucide="folder-kanban"></i>
+                <span>2+ Projects Built</span>
+              </div>
+              <div class="about-floating-badge badge-vision animate-float"
+                style="animation-delay: 1.5s; animation-duration: 8s;">
+                <i data-lucide="sparkles"></i>
+                <span>Full-Stack Developer</span>
+              </div>
+            </div>
+            <!-- Abstract Background Shapes -->
+            <div class="about-shape shape-dots" aria-hidden="true"></div>
+            <div class="about-shape shape-circle" aria-hidden="true"></div>
+          </div>
+
+          <!-- Right Column: Content Architecture (Summary + Specializations + Highlights) -->
+          <div class="about-details-column">
+            <!-- Professional Summary Card -->
+            <div class="about-card about-summary-card glass-strong reveal" data-parallax-depth="3"
+              style="transition-delay: 0.15s;">
+              <div class="card-header-mini">
+                <span class="card-eyebrow">PROFESSIONAL SUMMARY</span>
+              </div>
+              <p class="summary-paragraph">
+                I’m a <strong class="text-contrast">B.Tech 4th-year Computer Science and Engineering student</strong>
+                and a Full-Stack Developer with strong problem-solving abilities and hands-on experience in building
+                responsive web applications, REST APIs, database-driven systems, and scalable software solutions.
+              </p>
+              <p class="summary-paragraph">
+                I enjoy building modern, scalable full-stack applications that solve real-world problems &mdash;
+                combining clean frontend experiences, robust backend APIs, efficient databases, and cloud technologies
+                to deliver reliable software solutions.
+              </p>
+            </div>
+
+            <!-- Two Subcards: Specializations + Quick Highlights -->
+            <div class="about-subcards-row">
+              <!-- Specializations -->
+              <div class="about-card about-spec-card glass-strong reveal" data-parallax-depth="4"
+                style="transition-delay: 0.2s;">
+                <div class="card-header-mini">
+                  <span class="card-eyebrow">SPECIALIZATIONS</span>
+                </div>
+                <div class="spec-chips-grid specialization-tools-grid">
+                  <span class="spec-chip specialization-tool specialization-tool--react">React.js</span>
+                  <span class="spec-chip specialization-tool specialization-tool--node">Node.js</span>
+                  <span class="spec-chip specialization-tool specialization-tool--express">Express.js</span>
+                  <span class="spec-chip specialization-tool specialization-tool--javascript">JavaScript</span>
+                  <span class="spec-chip specialization-tool specialization-tool--mongodb">MongoDB</span>
+                  <span class="spec-chip specialization-tool specialization-tool--sql">SQL</span>
+                  <span class="spec-chip specialization-tool specialization-tool--git">Git &amp; GitHub</span>
+                  <span class="spec-chip specialization-tool specialization-tool--aws">AWS</span>
+                </div>
+              </div>
+
+              <!-- Quick Highlights -->
+              <div class="about-card about-highlights-card glass-strong reveal" data-parallax-depth="4"
+                style="transition-delay: 0.25s;">
+                <div class="card-header-mini">
+                  <span class="card-eyebrow">QUICK HIGHLIGHTS</span>
+                </div>
+                <ul class="highlights-checklist">
+                  <li>
+                    <i data-lucide="check-circle-2" class="highlight-check-icon"></i>
+                    <span>Built responsive and user-friendly full-stack web applications</span>
+                  </li>
+
+                  <li>
+                    <i data-lucide="check-circle-2" class="highlight-check-icon"></i>
+                    <span>Developed secure REST APIs and scalable backend services</span>
+                  </li>
+
+                  <li>
+                    <i data-lucide="check-circle-2" class="highlight-check-icon"></i>
+                    <span>Integrated databases, authentication, and cloud deployment</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Integrated macOS Terminal Component with Interactive Theme Toggle -->
+        <div class="about-terminal-stage reveal" data-parallax-depth="7" style="transition-delay: 0.3s;">
+          <div id="about-interactive-terminal" class="macos-terminal theme-light" role="region"
+            aria-label="Interactive Developer Terminal">
+            <!-- Terminal Header Bar (ONLY Drag Handle) -->
+            <div class="terminal-header about-terminal-titlebar">
+              <div class="terminal-controls" aria-hidden="true">
+                <span class="control-dot dot-close"></span>
+                <span class="control-dot dot-minimize"></span>
+                <span class="control-dot dot-maximize"></span>
+              </div>
+              <div class="terminal-title">Terminal</div>
+              <div class="terminal-actions">
+                <button type="button" id="term-theme-toggle-btn" class="terminal-theme-btn"
+                  aria-label="Toggle terminal color theme" title="Toggle Terminal Light / Dark Theme">
+                  <span id="term-theme-icon" class="theme-btn-icon" aria-hidden="true">🌙</span>
+                </button>
+              </div>
+            </div>
+            <!-- Terminal Body Content (Non-Draggable) -->
+            <div class="terminal-body about-terminal-body">
+              <div class="terminal-line terminal-login">Last login: <span id="term-login-time">Tue Sep 8 23:00:00</span>
+                on console</div>
+              <div class="terminal-line terminal-cmd"><span class="term-prompt-user">user@machine:~$</span> <span
+                  class="term-command">fortune AshokVennapusa.fortune</span></div>
+              <div class="terminal-line terminal-response"><span class="term-prompt-bot">bot@gpt:~$</span> <span
+                  id="term-quote-text" class="term-quote">Precision may not be attainable, but if we chase perfection,
+                  we can catch excellence.</span><span class="term-cursor" aria-hidden="true">▌</span></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. Tech Stack Section -->
+    <section id="skills" class="section-padding">
+      <!-- Living AI & Data Network Background Canvas (Isolated to Skills section) -->
+      <canvas id="skills-network-canvas" class="skills-network-canvas" aria-hidden="true"></canvas>
+
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow gradient-text">Skills</div>
+          <h2 class="section-title">
+            My <span class="gradient-text">Tech Stack</span>
+          </h2>
+          <p class="section-subtitle">
+            Technologies and tools I use to build data-driven applications, automate workflows, and develop intelligent
+            solutions.
+          </p>
+        </div>
+
+        <!-- Programming Languages -->
+        <h3 class="skills-category-title">
+          <i data-lucide="code2" style="width: 1.15rem; height: 1.15rem;"></i> Programming Languages
+        </h3>
+        <div class="skills-category-grid">
+          <!-- Python (Primary) -->
+          <div class="skill-card glass-strong reveal primary-skill" style="transition-delay: 0s;">
+            <span class="skill-badge">Core</span>
+            <div class="skill-card-icon-wrapper">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+                alt="Python" class="skill-card-icon" loading="lazy" />
+            </div>
+            <div class="skill-card-info">
+              <h4 class="skill-card-name">Python</h4>
+            </div>
+          </div>
+          <!-- Java (Secondary) -->
+          <div class="skill-card glass-strong reveal" style="transition-delay: 0.05s;">
+            <div class="skill-card-icon-wrapper">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java"
+                class="skill-card-icon" loading="lazy" />
+            </div>
+            <div class="skill-card-info">
+              <h4 class="skill-card-name">Java</h4>
+            </div>
+          </div>
+          <!-- C -->
+          <div class="skill-card glass-strong reveal" style="transition-delay: 0.1s;">
+            <div class="skill-card-icon-wrapper">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="C"
+                class="skill-card-icon" loading="lazy" />
+            </div>
+            <div class="skill-card-info">
+              <h4 class="skill-card-name">C</h4>
+            </div>
+          </div>
+          <!-- HTML5 -->
+          <div class="skill-card glass-strong reveal" style="transition-delay: 0.15s;">
+            <div class="skill-card-icon-wrapper">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5"
+                class="skill-card-icon" loading="lazy" />
+            </div>
+            <div class="skill-card-info">
+              <h4 class="skill-card-name">HTML5</h4>
+            </div>
+          </div>
+          <!-- CSS3 -->
+          <div class="skill-card glass-strong reveal" style="transition-delay: 0.2s;">
+            <div class="skill-card-icon-wrapper">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3"
+                class="skill-card-icon" loading="lazy" />
+            </div>
+            <div class="skill-card-info">
+              <h4 class="skill-card-name">CSS3</h4>
+            </div>
+          </div>
+          <!-- JavaScript (Secondary) -->
+          <div class="skill-card glass-strong reveal" style="transition-delay: 0.25s;">
+            <div class="skill-card-icon-wrapper">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+                alt="JavaScript" class="skill-card-icon" loading="lazy" />
+            </div>
+            <div class="skill-card-info">
+              <h4 class="skill-card-name">JavaScript</h4>
+            </div>
+          </div>
+        </div>
+
+
+
+        <!-- Databases -->
+        <h3 class="skills-category-title">
+          <i data-lucide="database" style="width: 1.15rem; height: 1.15rem;"></i> Databases
+        </h3>
+        <div class="skills-category-grid">
+          <!-- MySQL (Secondary) -->
+          <div class="skill-card glass-strong reveal" style="transition-delay: 0s;">
+            <div class="skill-card-icon-wrapper">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL"
+                class="skill-card-icon" loading="lazy" />
+            </div>
+            <div class="skill-card-info">
+              <h4 class="skill-card-name">MySQL</h4>
+            </div>
+          </div>
+          <!-- MongoDB (Secondary) -->
+          <div class="skill-card glass-strong reveal" style="transition-delay: 0.05s;">
+            <div class="skill-card-icon-wrapper">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg"
+                alt="MongoDB" class="skill-card-icon" loading="lazy" />
+            </div>
+            <div class="skill-card-info">
+              <h4 class="skill-card-name">MongoDB</h4>
+            </div>
+          </div>
+        </div>
+
+        <!-- Development Tools -->
+        <h3 class="skills-category-title">
+          <i data-lucide="wrench" style="width: 1.15rem; height: 1.15rem;"></i> Development Tools
+        </h3>
+        <div class="skills-category-grid">
+          <!-- Git -->
+          <div class="skill-card glass-strong reveal" style="transition-delay: 0s;">
+            <div class="skill-card-icon-wrapper">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git"
+                class="skill-card-icon" loading="lazy" />
+            </div>
+            <div class="skill-card-info">
+              <h4 class="skill-card-name">Git</h4>
+            </div>
+          </div>
+          <!-- GitHub (Secondary) -->
+          <div class="skill-card glass-strong reveal" style="transition-delay: 0.05s;">
+            <div class="skill-card-icon-wrapper">
+              <img src="https://www.vectorlogo.zone/logos/github/github-tile.svg" alt="GitHub" class="skill-card-icon"
+                loading="lazy" />
+            </div>
+            <div class="skill-card-info">
+              <h4 class="skill-card-name">GitHub</h4>
+            </div>
+          </div>
+          <!-- VS Code (Secondary) -->
+          <div class="skill-card glass-strong reveal" style="transition-delay: 0.1s;">
+            <div class="skill-card-icon-wrapper">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"
+                alt="VS Code" class="skill-card-icon" loading="lazy" />
+            </div>
+            <div class="skill-card-info">
+              <h4 class="skill-card-name">VS Code</h4>
+            </div>
+          </div>
+          <!-- Jupyter Notebook -->
+          <div class="skill-card glass-strong reveal" style="transition-delay: 0.15s;">
+            <div class="skill-card-icon-wrapper">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg"
+                alt="Jupyter Notebook" class="skill-card-icon" loading="lazy" />
+            </div>
+            <div class="skill-card-info">
+              <h4 class="skill-card-name">Jupyter</h4>
+            </div>
+          </div>
+          <!-- Postman (Secondary) -->
+          <div class="skill-card glass-strong reveal" style="transition-delay: 0.2s;">
+            <div class="skill-card-icon-wrapper">
+              <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman"
+                class="skill-card-icon" loading="lazy" />
+            </div>
+            <div class="skill-card-info">
+              <h4 class="skill-card-name">Postman</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Experience Timeline Section -->
+    <section id="experience" class="section-padding">
+      <!-- Decorative Career Journey Rocket & S-Path Track -->
+      <div class="experience-rocket-track" aria-hidden="true">
+        <svg class="experience-rocket-svg" id="experience-rocket-svg">
+          <defs>
+            <mask id="experience-rocket-mask">
+              <path id="experience-rocket-mask-path" d="" fill="none" stroke="#FFFFFF" stroke-width="8"
+                stroke-linecap="round" stroke-linejoin="round"></path>
+            </mask>
+          </defs>
+          <!-- Subtle guide S-path -->
+          <path id="experience-rocket-path" class="experience-rocket-path" d=""></path>
+          <!-- Active subtle travel trail -->
+          <path id="experience-rocket-trail" class="experience-rocket-trail" mask="url(#experience-rocket-mask)" d="">
+          </path>
+        </svg>
+        <div id="experience-rocket-wrapper" class="experience-rocket-wrapper">
+          <div id="experience-rocket" class="experience-rocket">
+            <!-- Illustrated / Hand-Drawn Styled SVG Rocket -->
+            <svg class="rocket-svg-art" viewBox="0 0 36 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Subtle soft exhaust smoke puffs -->
+              <g class="rocket-exhaust">
+                <circle cx="18" cy="43" r="2.2" fill="#E5E7EB" opacity="0.75" />
+                <circle cx="18" cy="46.5" r="1.5" fill="#D1D5DB" opacity="0.5" />
+              </g>
+              <!-- Rocket Nozzle -->
+              <path d="M15 37H21L19.5 40H16.5L15 37Z" fill="#374151" stroke="#1F2937" stroke-width="1.2"
+                stroke-linejoin="round" />
+              <!-- Left Fin -->
+              <path d="M12 28C9 28.5 6 32 5.5 37C8.5 37 11.5 35 12.5 33.5V28H12Z" fill="#FFFFFF" stroke="#1F2937"
+                stroke-width="1.4" stroke-linejoin="round" />
+              <!-- Right Fin -->
+              <path d="M24 28C27 28.5 30 32 30.5 37C27.5 37 24.5 35 23.5 33.5V28H24Z" fill="#FFFFFF" stroke="#1F2937"
+                stroke-width="1.4" stroke-linejoin="round" />
+              <!-- Rocket Main Fuselage Body -->
+              <path d="M18 4C14.5 12 12 21 12 37C14 38 22 38 24 37C24 21 21.5 12 18 4Z" fill="#FFFFFF" stroke="#1F2937"
+                stroke-width="1.5" stroke-linejoin="round" />
+              <!-- Rocket Nose Cone Accent -->
+              <path d="M18 4C16.8 7.5 15.6 11 15 13C16.8 13.5 19.2 13.5 21 13C20.4 11 19.2 7.5 18 4Z" fill="#111827"
+                stroke="#111827" stroke-width="1.2" stroke-linejoin="round" />
+              <!-- Porthole Window -->
+              <circle cx="18" cy="20" r="3.2" fill="#E5E7EB" stroke="#1F2937" stroke-width="1.3" />
+              <circle cx="18" cy="20" r="2.1" fill="#F3F4F6" />
+              <!-- Porthole Glass Glint -->
+              <path d="M17 18.5C17.5 18.2 18.5 18.2 19 18.7" stroke="#9CA3AF" stroke-width="0.8"
+                stroke-linecap="round" />
+              <!-- Center Body Detail Stitch / Seam -->
+              <line x1="18" y1="26" x2="18" y2="33" stroke="#D1D5DB" stroke-width="1" stroke-linecap="round" />
+            </svg>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow gradient-text">Experience</div>
+          <h2 class="section-title">
+            My <span class="gradient-text">Journey</span>
+          </h2>
+        </div>
+
+        <div class="experience-container">
+          <div class="experience-timeline-line"></div>
+          <div class="experience-list">
+            <!-- Item 1 -->
+            <div class="reveal">
+              <div class="experience-item left">
+                <div class="experience-dot gradient-bg"></div>
+                <div class="experience-card glass-strong glow-hover">
+                  <div class="experience-card-header">
+                    <div class="experience-card-icon gradient-bg">
+                      <i data-lucide="briefcase" style="width: 1.25rem; height: 1.25rem;"></i>
+                    </div>
+                    <div>
+                      <h3 class="experience-card-role">Web Development Intern</h3>
+                      <div class="experience-card-org"> Andhra Pradesh State Skill Development Corporation (APSSDC)
+                      </div>
+                    </div>
+                  </div>
+                  <div class="experience-card-date">May – July 2025</div>
+                  <p class="experience-card-desc">
+                    Successfully completed the Summer Online Internship Program – 2025
+                    focused on Web Development using Django. Gained hands-on experience
+                    in developing web applications and working with Django-based
+                    application development.
+                  </p>
+                  <div class="experience-card-badges">
+                    <span class="experience-badge glass">Django</span>
+                    <span class="experience-badge glass">Python</span>
+                    <span class="experience-badge glass">Web Development</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="reveal" style="transition-delay: 0.1s;">
+              <div class="experience-item right">
+                <div class="experience-dot gradient-bg"></div>
+                <div class="experience-card glass-strong glow-hover">
+                  <div class="experience-card-header">
+                    <div class="experience-card-icon gradient-bg">
+                      <i data-lucide="briefcase" style="width: 1.25rem; height: 1.25rem;"></i>
+                    </div>
+                    <div>
+                      <h3 class="experience-card-role">Full Stack Developer – MERN Stack</h3>
+                      <div class="experience-card-org">SmartBridge Educational Services Pvt. Ltd.</div>
+                    </div>
+                  </div>
+                  <div class="experience-card-date">June – July 2026</div>
+                  <p class="experience-card-desc">
+                    Successfully completed a 2-month virtual internship program focused
+                    on Full Stack Development using the MERN Stack. Gained hands-on
+                    experience in building responsive web applications, developing
+                    frontend and backend functionality, working with REST APIs, and
+                    integrating databases to create scalable web solutions.
+                  </p>
+                  <div class="experience-card-badges">
+                    <span class="experience-badge glass">HTML &amp; CSS</span>
+                    <span class="experience-badge glass">React.js</span>
+                    <span class="experience-badge glass">Node.js</span>
+                    <span class="experience-badge glass">Express.js</span>
+                    <span class="experience-badge glass">MongoDB</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Projects Section -->
+    <section id="projects" class="section-padding">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow gradient-text">Projects</div>
+          <h2 class="section-title">
+            Featured <span class="gradient-text">Work</span>
+          </h2>
+          <p class="section-subtitle">
+            Full-stack web applications and scalable platforms built with modern technologies.
+          </p>
+        </div>
+
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="All">All Projects</button>
+          <button class="filter-btn" data-filter="MERN">MERN Stack</button>
+          <button class="filter-btn" data-filter="AI">AI &amp; Automation</button>
+          <button class="filter-btn" data-filter="FullStack">Full Stack</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: DARSHAN - Temple Booking Platform -->
+          <div class="project-card-wrapper reveal" data-category="MERN FullStack WebApp"
+            style="transition-delay: 0.12s;">
+            <article class="project-card glass-strong glow-hover">
+              <div class="project-card-banner">
+                <img id="darshan-main-img" src="assets/darshan_dashboard.png"
+                  alt="DARSHAN — Temple Booking Platform Dashboard" class="project-card-img" loading="lazy" />
+                <div class="project-card-banner-icon">
+                  <div class="project-icon-box glass-strong">
+                    <i data-lucide="landmark"></i>
+                  </div>
+                </div>
+                <span class="project-card-category glass">MERN Stack • Full Stack</span>
+              </div>
+              <div class="project-card-content">
+                <div class="project-header-row">
+                  <h3 class="project-card-title">DARSHAN — Temple Booking Platform</h3>
+                </div>
+                <p class="project-card-desc">
+                  A comprehensive spiritual travel and temple booking ecosystem engineered with the MERN stack. Devotees
+                  can seamlessly discover sacred destinations, book real-time Darshan slots across major Indian temples,
+                  coordinate multi-modal pilgrimage itineraries, and make secure donations through an interactive live
+                  dashboard.
+                </p>
+
+
+                <div class="project-card-features">
+                  <div class="project-feature-item">
+                    <span class="project-feature-bullet"></span> Real-Time Darshan Slot Booking
+                  </div>
+                  <div class="project-feature-item">
+                    <span class="project-feature-bullet"></span> Integrated Multi-Modal Journey Planner
+                  </div>
+                  <div class="project-feature-item">
+                    <span class="project-feature-bullet"></span> Live Booking Analytics &amp; Slot Metrics
+                  </div>
+                  <div class="project-feature-item">
+                    <span class="project-feature-bullet"></span> Role-Based Devotee &amp; Admin Dashboards
+                  </div>
+                </div>
+
+                <div class="project-card-stack">
+                  <span class="project-stack-tag glass">MongoDB</span>
+                  <span class="project-stack-tag glass">Express.js</span>
+                  <span class="project-stack-tag glass">React.js</span>
+                  <span class="project-stack-tag glass">Node.js</span>
+                  <span class="project-stack-tag glass">Three.js</span>
+                  <span class="project-stack-tag glass">REST API</span>
+                  <span class="project-stack-tag glass">JWT Auth</span>
+                </div>
+
+                <div class="project-card-links">
+                  <a href="https://github.com/ashokreddy92/DARSHAN" target="_blank" rel="noopener noreferrer"
+                    class="project-link gradient-text">
+                    <i data-lucide="external-link" style="width: 1rem; height: 1rem;"></i> Live Demo
+                  </a>
+                  <a href="https://github.com/ashokreddy92/DARSHAN" target="_blank" rel="noopener noreferrer"
+                    class="project-link project-link-code">
+                    <i class="fa-brands fa-github"
+                      style="font-size: 1rem; width: 1rem; height: 1rem; display: inline-flex; align-items: center; justify-content: center;"></i>
+                    Code
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 2: AI Voice Assistant -->
+          <div class="project-card-wrapper reveal" data-category="MERN AI FullStack Automation"
+            style="transition-delay: 0.24s;">
+            <article class="project-card glass-strong glow-hover">
+              <div class="project-card-banner">
+                <img id="voice-main-img" src="assets/voice_assistant_dashboard.png"
+                  alt="AI Voice Assistant — Smart Voice Companion Dashboard" class="project-card-img" loading="lazy" />
+                <div class="project-card-banner-icon">
+                  <div class="project-icon-box glass-strong">
+                    <i data-lucide="bot"></i>
+                  </div>
+                </div>
+                <span class="project-card-category glass">AI &amp; MERN Stack</span>
+              </div>
+              <div class="project-card-content">
+                <div class="project-header-row">
+                  <h3 class="project-card-title">AI Voice Assistant — Smart Voice Companion</h3>
+                </div>
+                <p class="project-card-desc">
+                  An intelligent AI voice assistant built with the MERN stack and Web Speech API. Devotees and power
+                  users can speak natural voice commands to launch desktop apps, search the web, control media playback,
+                  execute OS shortcuts, and monitor command execution with real-time waveform analytics.
+                </p>
+
+
+                <div class="project-card-features">
+                  <div class="project-feature-item">
+                    <span class="project-feature-bullet"></span> Speech Recognition &amp; Voice Commands
+                  </div>
+                  <div class="project-feature-item">
+                    <span class="project-feature-bullet"></span> App Automation &amp; Web Search
+                  </div>
+                  <div class="project-feature-item">
+                    <span class="project-feature-bullet"></span> Desktop OS Shortcuts &amp; Power Controls
+                  </div>
+                  <div class="project-feature-item">
+                    <span class="project-feature-bullet"></span> Live Voice Activity &amp; Usage Analytics
+                  </div>
+                </div>
+
+                <div class="project-card-stack">
+                  <span class="project-stack-tag glass">React.js</span>
+                  <span class="project-stack-tag glass">Node.js</span>
+                  <span class="project-stack-tag glass">Express.js</span>
+                  <span class="project-stack-tag glass">MongoDB</span>
+                  <span class="project-stack-tag glass">Web Speech API</span>
+                  <span class="project-stack-tag glass">Tailwind CSS</span>
+                  <span class="project-stack-tag glass">REST API</span>
+                </div>
+
+                <div class="project-card-links">
+                  <a href="https://github.com/ashokreddy92/voiceassistant" target="_blank" rel="noopener noreferrer"
+                    class="project-link gradient-text">
+                    <i data-lucide="external-link" style="width: 1rem; height: 1rem;"></i> Live Demo
+                  </a>
+                  <a href="https://github.com/ashokreddy92/voiceassistant" target="_blank" rel="noopener noreferrer"
+                    class="project-link project-link-code">
+                    <i class="fa-brands fa-github"
+                      style="font-size: 1rem; width: 1rem; height: 1rem; display: inline-flex; align-items: center; justify-content: center;"></i>
+                    Code
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Certifications Section -->
+    <section id="certifications" class="section-padding">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow gradient-text">Certifications</div>
+          <h2 class="section-title">
+            Verified <span class="gradient-text">Credentials</span>
+          </h2>
+        </div>
+
+        <div class="certifications-grid">
+          <!-- Cert 1 -->
+          <div class="reveal" style="transition-delay: 0.08s;">
+            <div class="cert-card cert-smartbridge glass-strong glow-hover">
+              <div class="cert-card-icon">
+                <img src="assets/smartbridge.png" alt="SmartBridge Logo" class="cert-logo">
+              </div>
+              <div class="cert-org">SmartBridge &amp; APSCHE</div>
+              <h3 class="cert-title">Full Stack Developer (MERN Stack) Virtual Internship</h3>
+              <a href="https://drive.google.com/file/d/1JvkP9PExNG6g0-BsGe0_OuNhGUvHT6YB/view?usp=sharing"
+                target="_blank" rel="noopener noreferrer" class="cert-verify-link"
+                aria-label="Verify SmartBridge Full Stack Developer MERN Stack certificate">
+                Verify <i data-lucide="external-link" style="width: 0.75rem; height: 0.75rem;"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Cert 2 -->
+          <div class="reveal" style="transition-delay: 0.16s;">
+            <div class="cert-card cert-cisco glass-strong glow-hover">
+              <div class="cert-card-icon">
+                <img src="assets/cisco.png" alt="Cisco Networking Academy Logo" class="cert-logo">
+              </div>
+              <div class="cert-org">Cisco Networking Academy</div>
+              <h3 class="cert-title">Python Essentials 1</h3>
+              <a href="https://drive.google.com/file/d/1EqowcVIeC-_6JBZVYO8Ujej2i_V18AXr/view?usp=sharing"
+                target="_blank" rel="noopener noreferrer" class="cert-verify-link"
+                aria-label="Verify Cisco Python Essentials 1 certificate">
+                Verify <i data-lucide="external-link" style="width: 0.75rem; height: 0.75rem;"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Contact Section -->
+    <section id="contact" class="section-padding">
+      <div class="absolute inset-0 grid-bg opacity-30 pointer-events-none"></div>
+      <div
+        class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] gradient-bg blur-3xl opacity-10 rounded-full">
+      </div>
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow gradient-text">Contact</div>
+          <h2 class="section-title">
+            Let's Build <span class="gradient-text">Data-Driven Solutions</span> Together
+          </h2>
+          <p class="section-subtitle">
+            Have a project, role, or idea in mind? Drop a message.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="reveal">
+            <div class="contact-info-card glass-strong">
+              <div class="contact-info-item">
+                <div class="contact-info-icon-box glass">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div>
+                  <div class="contact-info-lbl">Email</div>
+                  <div class="contact-info-val">Vennapusaashok8@gmail.com</div>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <div class="contact-info-icon-box glass">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+                <div>
+                  <div class="contact-info-lbl">Phone</div>
+                  <div class="contact-info-val">+91 9948287427</div>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <div class="contact-info-icon-box glass">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </div>
+                <div>
+                  <div class="contact-info-lbl">LinkedIn</div>
+                  <div class="contact-info-val">/in/ashok-vennapusa-b15481357</div>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <div class="contact-info-icon-box glass">
+                  <i class="fa-brands fa-github"></i>
+                </div>
+                <div>
+                  <div class="contact-info-lbl">GitHub</div>
+                  <div class="contact-info-val">@ashokreddy92</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal" style="transition-delay: 0.1s;">
+            <form id="contact-form" class="contact-form glass-strong">
+              <div class="form-row">
+                <input required type="text" name="name" id="name" placeholder="Your name" class="form-input" />
+                <input required type="email" name="email" id="email" placeholder="Email" class="form-input" />
+              </div>
+              <input required type="text" name="subject" id="subject" placeholder="Subject" class="form-input" />
+              <textarea required name="message" id="message" rows="5" placeholder="Tell me about your project..."
+                class="form-textarea"></textarea>
+              <button type="submit" class="form-submit-btn" aria-label="Send Message">
+                <span class="btn-text">Send Message</span>
+                <i data-lucide="send" class="btn-icon"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. Footer Section -->
+  <footer class="reveal footer-glass">
+    <div class="container footer-container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="footer-logo-badge gradient-bg">AK</span>
+            <span class="gradient-text">Ashok</span>
+          </div>
+          <p class="footer-tagline">Designed &amp; Developed by Ashok.</p>
+        </div>
+
+        <div class="footer-socials">
+          <a href="https://github.com/ashokreddy92" target="_blank" rel="noopener noreferrer"
+            class="social-icon-btn github" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/ashok-vennapusa-b15481357" target="_blank" rel="noopener noreferrer"
+            class="social-icon-btn linkedin" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:vennapusaashok8@gmail.com" class="social-icon-btn email" aria-label="Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+          <a href="https://wa.me/919948287427" target="_blank" rel="noopener noreferrer"
+            class="social-icon-btn whatsapp" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">© <span id="current-year">2026</span>Ashok vennapusa. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top Button -->
+  <a href="#hero" id="back-to-top" class="back-to-top" aria-label="Back to top">
+    <i data-lucide="arrow-up"></i>
+  </a>
+
+  <!-- Global Toast container -->
+  <div id="toast-container"></div>
+
+  <!-- 11. CDNs & Scripts -->
+  <!-- Lucide CDN for icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- EmailJS SDK CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script type="module" src="script.js"></script>
+  <script>
+    // Populate current year in footer
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+  </script>
+</body>
+
+</html>
